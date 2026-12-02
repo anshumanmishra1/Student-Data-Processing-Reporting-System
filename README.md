@@ -1,35 +1,33 @@
 # 🎓 Student Data Processing & Reporting System
 
-**Developed by: Anshuman Mishra
+**Developed by: Anshuman Mishra**
 
 **Python Lab Assessment 2 | CSE601**
+
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-Analysis-013243?logo=numpy)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?logo=pandas)](https://pandas.pydata.org/)
 
 ---
 
 ## 📌 Project Overview
 
-The **Student Data Processing & Reporting System** is a Python-based application developed as part of Lab Assessment 2 for the subject **Problem Solving and Advanced Programming Concepts (CSE601)**.
+The **Student Data Processing & Reporting System** is a Python-based application developed for Lab Assessment 2 in **Problem Solving and Advanced Programming Concepts (CSE601)**.
 
-The project demonstrates practical implementation of Python programming, data cleaning, data structures, NumPy, Pandas, statistical analysis, automated report generation and unit testing.
-
-It processes student, sales and department datasets and transforms raw data into meaningful analytical insights and structured reports.
-
----
+The project demonstrates practical use of Python programming, data cleaning, data structures, NumPy, Pandas, statistical analysis, report generation, and unit testing. It processes student, sales, and department datasets and converts raw data into structured information and analytical reports.
 
 ## 🎯 Project Objectives
 
 - Load and process CSV datasets.
-- Handle missing values, duplicate records and invalid data.
-- Implement Python collections and data structures.
-- Perform numerical analysis using NumPy.
-- Perform data manipulation using Pandas.
+- Identify and handle missing values, duplicate records, and invalid data.
+- Apply Python collections and data structures.
+- Perform numerical and statistical analysis using NumPy.
+- Clean, filter, sort, group, and analyse data using Pandas.
 - Calculate student grades and academic performance.
-- Analyze sales and departmental performance.
-- Generate automated CSV and text reports.
-- Validate project functionality through unit testing.
-- Implement modular and reusable Python code.
-
----
+- Analyse sales and departmental performance.
+- Generate CSV and text reports.
+- Validate functionality through automated unit testing.
+- Organise the application into reusable Python modules.
 
 ## 🛠️ Technologies Used
 
@@ -38,69 +36,48 @@ It processes student, sales and department datasets and transforms raw data into
 | Python | Core programming language |
 | NumPy | Numerical and statistical analysis |
 | Pandas | Data cleaning and manipulation |
-| CSV | Dataset storage |
+| CSV | Dataset storage and exchange |
 | Unittest | Automated testing |
 | PyCharm | Development environment |
 | Git | Version control |
-| GitHub | Repository management |
+| GitHub | Repository hosting |
 | Markdown | Project documentation |
-
----
 
 ## 📂 Project Structure
 
 ```text
-student_data_processing/
+Student-Data-Processing-Reporting-System/
 │
-├── data/
-│   ├── students.csv
-│   ├── students_clean.csv
-│   ├── sales.csv
-│   ├── sales_clean.csv
-│   ├── departments.csv
-│   └── departments_clean.csv
+├── data/                   # Input and processed datasets
+├── output/                 # Generated reports and analysis files
+├── tests/                  # Test-related files
 │
-├── output/
-│   ├── student_report.txt
-│   ├── sales_report.txt
-│   ├── data_quality_report.txt
-│   ├── student_analysis.csv
-│   └── sales_analysis.csv
-│
-├── tests/
-│   ├── test_project.py
-│   └── test_log.md
-│
-├── main.py
-├── data_loader.py
-├── data_cleaning.py
-├── collections_ops.py
-├── numpy_analysis.py
-├── pandas_analysis.py
-├── reports.py
-├── requirements.txt
+├── collections_ops.py      # Python collection operations
+├── data_cleaning.py        # Data cleaning and validation
+├── data_loader.py          # Dataset loading
+├── main.py                 # Main application entry point
+├── numpy_analysis.py       # NumPy-based analysis
+├── pandas_analysis.py     # Pandas-based analysis
+├── reports.py              # Report generation
+├── test_numpy.py           # NumPy-related tests
+├── requirements.txt        # Project dependencies
 ├── .gitignore
 └── README.md
 ```
-
----
 
 ## 📚 Module Description
 
 | Module | Description |
 |---|---|
 | `main.py` | Main application and workflow execution |
-| `data_loader.py` | Loads CSV files and record-based datasets |
-| `data_cleaning.py` | Handles missing values, duplicates and invalid records |
+| `data_loader.py` | Loads CSV files and datasets |
+| `data_cleaning.py` | Handles missing values, duplicates, and invalid records |
 | `collections_ops.py` | Implements Python collection operations |
 | `numpy_analysis.py` | Performs numerical and statistical calculations |
-| `pandas_analysis.py` | Performs filtering, sorting, grouping and data analysis |
+| `pandas_analysis.py` | Performs filtering, sorting, grouping, and data analysis |
 | `reports.py` | Generates structured analytical reports |
-| `test_project.py` | Contains automated unit tests |
-| `test_log.md` | Documents test execution results |
-| `requirements.txt` | Lists project dependencies |
-
----
+| `test_numpy.py` | Contains NumPy-related tests |
+| `requirements.txt` | Lists the project dependencies |
 
 ## ⚙️ Project Workflow
 
@@ -122,11 +99,9 @@ Automated Report Generation
 Unit Testing and Validation
 ```
 
----
-
 ## 🧹 Data Cleaning
 
-The project implements the following data cleaning operations:
+The project demonstrates the following data-cleaning operations:
 
 - Duplicate record removal
 - Missing numerical value handling using median
@@ -147,11 +122,9 @@ The project implements the following data cleaning operations:
 | Numerical values filled | 3 |
 | Text values filled | 1 |
 
----
-
 ## 📊 Student Performance Analysis
 
-The student analysis module evaluates academic performance using statistical calculations, grade assignment and departmental grouping.
+The student analysis module evaluates academic performance using statistical calculations, grade assignment, and departmental grouping.
 
 | Performance Metric | Result |
 |---|---:|
@@ -178,11 +151,9 @@ The student analysis module evaluates academic performance using statistical cal
 - The overall average student percentage was 74.43%.
 - Department-wise grouping helps identify differences in academic performance.
 
----
-
 ## 💰 Sales Data Analysis
 
-The sales analysis module processes transaction records and generates product-wise, region-wise and monthly sales insights.
+The sales analysis module processes transaction records and generates product-wise, region-wise, and monthly sales insights.
 
 | Sales Metric | Result |
 |---|---:|
@@ -207,11 +178,9 @@ The sales analysis module processes transaction records and generates product-wi
 | April | ₹3,39,800 |
 | **Total** | **₹8,08,100** |
 
----
-
 ## 📈 NumPy Implementation
 
-NumPy is used to perform numerical and statistical operations, including:
+NumPy is used for numerical and statistical operations, including:
 
 - Array-based calculations
 - Mean and median
@@ -219,29 +188,24 @@ NumPy is used to perform numerical and statistical operations, including:
 - Numerical data processing
 - Statistical performance analysis
 
----
-
 ## 🐼 Pandas Implementation
 
-Pandas is used for structured data processing and analytical operations, including:
+Pandas is used for structured data processing and analysis, including:
 
 - DataFrame creation
 - CSV file processing
-- Missing value handling
+- Missing-value handling
 - Duplicate removal
-- Data filtering
-- Data sorting
+- Data filtering and sorting
 - Grouping and aggregation
 - Frequency analysis
 - Grade assignment
 - Sales data preparation
 - CSV report generation
 
----
-
 ## 📑 Generated Reports
 
-All generated reports are stored inside the `output/` directory.
+Generated reports and analysis files are stored in the `output/` directory.
 
 | Report | Description |
 |---|---|
@@ -251,92 +215,81 @@ All generated reports are stored inside the `output/` directory.
 | `student_analysis.csv` | Processed student analysis |
 | `sales_analysis.csv` | Processed sales analysis |
 
-The reports provide structured results that can be used for further analysis and decision-making.
-
----
+The reports provide structured results for reviewing the processed datasets and their analysis.
 
 ## 🚀 Installation and Execution
 
 ### 1. Prerequisites
 
-Make sure the following software is installed:
+Install the following:
 
 - Python 3
 - Git
 - PyCharm or another Python IDE
 
-### 2. Clone the Repository
+### 2. Clone this repository
 
 ```bash
-git clone https://github.com/TechPankajsoni/2601940058_LA2_python.git
+git clone https://github.com/anshumanmishra1/Student-Data-Processing-Reporting-System.git
 ```
 
-### 3. Navigate to the Project Directory
+### 3. Open the project directory
 
 ```bash
-cd 2601940058_LA2_python
+cd Student-Data-Processing-Reporting-System
 ```
 
-### 4. Create a Virtual Environment
+### 4. Create a virtual environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 5. Activate the Virtual Environment
+### 5. Activate the virtual environment
 
-For Windows PowerShell:
+**Windows PowerShell**
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-For Linux or macOS:
+**Linux or macOS**
 
 ```bash
 source .venv/bin/activate
 ```
 
-### 6. Install Dependencies
+### 6. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Required Python libraries:
+The project uses NumPy and Pandas for data processing and analysis. Installing from `requirements.txt` is recommended so that the environment matches the project dependency list.
 
-```text
-numpy
-pandas
-```
-
-### 7. Run the Application
+### 7. Run the application
 
 ```bash
 python main.py
 ```
 
-Follow the application menu to execute the required operations.
+Follow the options provided by the application to run the available processing operations.
 
-Select option `5` to execute the complete processing workflow.
+### 8. View generated reports
 
-### 8. View Generated Reports
-
-Open the `output/` directory to access the generated CSV and text reports.
-
----
+After running the application, check the `output/` directory for generated CSV and text reports.
 
 ## 🧪 Automated Unit Testing
 
-The project uses Python's built-in `unittest` framework to validate implemented functionality.
+The project includes test-related files and uses Python's `unittest` framework.
 
-Run all tests using:
+Run test discovery from the project root:
 
 ```bash
-python -m unittest discover -s tests -v
+python -m unittest discover -v
 ```
 
-### Test Execution Summary
+The project README records the following test results:
 
 | Metric | Result |
 |---|---:|
@@ -352,17 +305,13 @@ Ran 20 tests
 OK
 ```
 
-All 20 implemented unit tests executed successfully. Detailed test results are available in `tests/test_log.md`.
-
-Passing these tests confirms the tested functionality but does not guarantee coverage of every possible input or edge case.
-
----
+These figures are the reported results for the project's recorded test run. Test outcomes may vary if the code or test data is changed.
 
 ## ✨ Key Features
 
 - Modular Python architecture
 - Automated data cleaning
-- Missing value handling
+- Missing-value handling
 - Duplicate detection
 - Statistical analysis
 - Student grade calculation
@@ -371,65 +320,49 @@ Passing these tests confirms the tested functionality but does not guarantee cov
 - Region-wise sales analysis
 - Monthly sales analysis
 - Automated report generation
-- CSV and text file exports
+- CSV and text exports
 - Automated unit testing
-- GitHub version control
+- Git and GitHub version control
 - Reusable Python modules
-
----
 
 ## 🔮 Future Enhancements
 
 - Interactive dashboards using Power BI
-- Data visualization using Matplotlib
+- Data visualisation using Matplotlib
 - Database integration using MySQL
 - Graphical user interface
-- Advanced exception handling
+- More extensive exception handling
 - Additional automated test coverage
 - Predictive analysis using machine learning
-
----
 
 ## 🎓 Academic Information
 
 | Field | Details |
 |---|---|
-| Developer | Pankaj Soni |
+| Developer | Anshuman Mishra |
 | Subject | Problem Solving and Advanced Programming Concepts |
 | Subject Code | CSE601 |
 | Assessment | Lab Assessment 2 |
 | Project | Student Data Processing & Reporting System |
 | Specialization | Artificial Intelligence and Machine Learning |
 
----
-
 ## 📝 Conclusion
 
-The Student Data Processing & Reporting System demonstrates the practical application of Python programming and data analytics concepts.
+The Student Data Processing & Reporting System demonstrates the practical application of Python programming and data analytics concepts. It brings together data loading, data cleaning, Python collections, NumPy, Pandas, report generation, and testing in a modular project.
 
-The project successfully integrates data loading, data cleaning, Python collections, NumPy, Pandas, report generation and automated testing into a modular application.
-
-The generated reports transform raw datasets into meaningful information and demonstrate the importance of data quality, statistical analysis and structured programming.
-
-All 20 implemented automated tests passed successfully.
-
----
+The generated reports turn raw datasets into structured information and demonstrate the importance of data quality, statistical analysis, and organised programming.
 
 ## 👨‍💻 About the Developer
 
-**Pankaj Soni**
+**Anshuman Mishra**
 
-Interested in Python programming, artificial intelligence, machine learning, data analytics and software development.
+Interested in Python programming, data analytics, artificial intelligence, machine learning, and software development.
 
-**GitHub:** [TechPankajsoni](https://github.com/TechPankajsoni)
-
----
+**GitHub:** [@anshumanmishra1](https://github.com/anshumanmishra1)
 
 ## 🔗 Repository
 
-[View Project on GitHub](https://github.com/TechPankajsoni/2601940058_LA2_python)
-
----
+[Student Data Processing & Reporting System](https://github.com/anshumanmishra1/Student-Data-Processing-Reporting-System)
 
 ## 📢 Academic Disclaimer
 
@@ -437,7 +370,7 @@ This project was developed for academic learning and laboratory assessment purpo
 
 ---
 
-**Designed and Developed by Pankaj Soni**
+**Designed and Developed by Anshuman Mishra**
 
 **Python • NumPy • Pandas • Data Analytics • Automated Testing**
 
